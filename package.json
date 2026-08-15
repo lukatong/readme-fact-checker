@@ -1,0 +1,16 @@
+{
+  "name": "readme-fact-checker",
+  "version": "0.1.0",
+  "description": "Verify local README claims against repository files.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "readme-fact-check": "bin/readme-fact-check.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
